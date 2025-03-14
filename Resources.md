@@ -6,4 +6,4 @@ This is documentation for the resources provisioned for the the AUCC website, an
 
 | Resource Name | Resource Type | Region | Notes |
 |---------------|---------------|--------|-------|
-| aucc-cmd-media-dev | S3 Bucket | ap-southeast-2 | dev s3 bucket |
+| aucc-cmd-media-dev | S3 Bucket | ap-southeast-2 | development s3 bucket. This is the image / file storage provider configured with payload cms. |
