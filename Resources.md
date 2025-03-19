@@ -1,6 +1,6 @@
 This is documentation for the resources provisioned for the the AUCC website, and their intended usage
 
-# AWS Resources Documentation
+## AWS Resources
 
 | Resource Name | Resource Type | Region | Notes |
 |---------------|---------------|--------|-------|
