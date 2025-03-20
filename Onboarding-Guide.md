@@ -77,7 +77,7 @@ pnpm build
 
 Example:
 ```sh
-git checkout -b dyzhuu-123-add-user-auth # This checks out a new feature branch from develop for the user authentication feature
+git checkout -b dyzhuu-123-add-user-auth develop # This checks out a new feature branch from develop for the user authentication feature
 ```
 
 ## Submitting a Pull Request (PR)
