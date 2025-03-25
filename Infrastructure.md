@@ -46,8 +46,7 @@ export AWS_ACCESS_KEY_ID=<YOUR_AWS_ACCESS_KEY_ID>
 export AWS_SECRET_ACCESS_KEY=<YOUR_AWS_SECRET_ACCESS_KEY>
 ```
 These environment variables will only persist for the current terminal session.
-
-Option 2: Permanent Setup via AWS CLI
+#### Option 2: Permanent Setup via AWS CLI
 Alternatively, you can configure your AWS credentials using the AWS CLI by running:
 
 ```bash
