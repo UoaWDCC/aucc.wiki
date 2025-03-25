@@ -71,9 +71,8 @@ pnpm build
 ```
 
 ## Branching Strategy
-- **`main`**: Stable production-ready code.
-- **`develop`**: Active development branch.
-- **Feature branches**: Create feature branches from `develop` using the format `<username>-<issue-number>-<feature-description>`.
+- **`main`**: Active development branch.
+- **Feature branches**: Create feature branches from `main` using the format `<username>-<issue-number>-<feature-description>`.
 
 Example:
 ```sh
