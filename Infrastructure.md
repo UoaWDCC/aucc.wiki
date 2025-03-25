@@ -7,6 +7,13 @@ The AUCC website is deployed on **[Fly.io](https://fly.io/)**, a platform that h
 - **aucc-staging**: This is where we deploy updates first to test them in a real-world environment without affecting users.
 - **aucc-production**: This is the live website that users visit. It holds the final, stable version of the app.
 
+---
+
+# Other Resources
+
+* **[Neon](neon.tech)**: A serverless Postgres provider. 
+
+---
 
 # AWS Resources
 > [!IMPORTANT]
