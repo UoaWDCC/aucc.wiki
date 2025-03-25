@@ -11,7 +11,7 @@
 
 ## Workflow
 1. Prioritize backlog in planning
-2. Break features into <2-day tasks
+2. Break features into tasks and assign storypoints
 3. Standups twice a week
 4. Demo working features weekly
 
