@@ -1,5 +1,13 @@
 This is documentation for the resources provisioned for the the AUCC website, and their intended usage
 
+# Compute
+
+The AUCC website is deployed on **[Fly.io](https://fly.io/)**, a platform that hosts our applications on virtual private servers (VPS). We have two separate environments for the website: **staging** and **production**.
+
+- **aucc-staging**: This is where we deploy updates first to test them in a real-world environment without affecting users.
+- **aucc-production**: This is the live website that users visit. It holds the final, stable version of the app.
+
+
 # AWS Resources
 > [!IMPORTANT]
 > All created resources should be prefixed with `aucc-` for clarity.
