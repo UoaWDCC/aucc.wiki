@@ -8,12 +8,12 @@ Make sure that you have been added to the AUCC team on Infisicial. If not, or if
 
 Once you have set up the Infisicial CLI with the AUCC project, you can access environment variables using either of the following commands:
 
-To inject environment variables into an application
 ```bash
+# To inject environment variables into an application
 infisical run -- npm run dev
 ```
-alternatively, you can generate an env file with
-```
+```bash
+# Alternatively, you can generate a local .env file with
 infisical export > .env
 ```
 *note: if you use this approach, you may need to periodically run the command to update the `.env` with the latest variables*
