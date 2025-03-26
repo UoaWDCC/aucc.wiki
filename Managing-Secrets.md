@@ -16,4 +16,4 @@ alternatively, you can generate an env file with
 ```
 infisical export > .env
 ```
-*note: if you use this approach, you may need to periodically run the command to refresh the `.env` file to update it with the latest variables*
+*note: if you use this approach, you may need to periodically run the command to update the `.env` with the latest variables*
