@@ -4,41 +4,48 @@ Welcome to the `aucc` repository! This guide will help you get set up and ready 
 Before getting started, ensure you have the following tools installed on your system:
 
 - **Git**: Version control system for managing code changes.
-  - Installation guide: [https://git-scm.com/book/en/v2/Getting-Started-Installing-Git](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git)
+  - You can install it [here](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git)
 - **Node.js**: JavaScript runtime required for running the project.
-  - Installation guide: [https://nodejs.org/en/download/](https://nodejs.org/en/download/)
-  - We also recommend installing a node version manager like [volta](https://volta.sh/) or [nvm](https://github.com/nvm-sh/nvm)
-- **(Recommended) VSCode**: Code editor
+  - We recommend using node version manager like [volta](https://volta.sh/) or [nvm](https://github.com/nvm-sh/nvm) to install your node version.
+- **(Recommended) VSCode**: This is our code editor of choice, and we have preconfigured some settings for formatting and linting with prettier and eslint.
 
 ## Setting Up the Project
 
 ### 1. Clone the Repository
-```sh
-# Using HTTPS
-git clone https://github.com/UoaWDCC/aucc.git
-```
 
-### 2. Navigate into the Project Directory
 ```sh
+git clone https://github.com/UoaWDCC/aucc.git
 cd aucc
 ```
 
-### 3. Install Dependencies
+### 2. Install node
+You can install node using one of the aforementioned version managers, it should infer the correct version `v22.14.0` from the project.
+```sh
+volta install node
+```
+or
+```sh
+nvm install
+nvm use
+```
+
+### 3. Install `pnpm`
+We are using `pnpm` as our node package manager
+
+If using Volta:
+```
+volta install pnpm@10.5.2
+```
+If using nvm:
+```
+npm i -g pnpm@10.5.2
+```
+
+### 4. Install Dependencies
+This will install the dependencies for the project
 ```sh
 pnpm install
 ```
-
-### 4. Setup Prettier in VS Code
-To ensure consistent code formatting, configure Prettier in your editor.
-
-- Follow this guide: [How to Format Code with Prettier in VS Code](https://www.digitalocean.com/community/tutorials/how-to-format-code-with-prettier-in-visual-studio-code)
-- Ensure your settings include:
-  ```json
-  {
-    "editor.formatOnSave": true,
-    "editor.defaultFormatter": "esbenp.prettier-vscode"
-  }
-  ```
 
 ## Running the Project
 To start the development server, run:
@@ -50,19 +57,19 @@ This will launch the application at `http://localhost:3000`.
 
 ## Useful Commands
 
-### Linting and Formatting
 Run ESLint and Prettier checks:
 ```sh
 pnpm lint  # Lint the project
 pnpm format  # Auto-format files
 ```
 
-### Running Tests
+Running Tests
 ```sh
 pnpm test
+pnpm test path/to/file.ts
 ```
 
-### Building the Project
+Generate types
 ```sh
 pnpm build
 ```
