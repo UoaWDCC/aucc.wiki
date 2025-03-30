@@ -31,9 +31,10 @@ This project aims to develop and deploy a dynamic content website using Next.js 
 - Develop a live swim tracker feature.
 
 # Tech Stack
-* [Next.js](https://nextjs.org/docs)
-* [TailwindCSS](https://tailwindcss.com/docs/installation/using-vite)
-* [PayloadCMS](https://payloadcms.com/docs/getting-started/what-is-payload)
+The AUCC website will mainly be built upon the following technologies:
+* [Next.js](https://nextjs.org/docs), a full stack web development framework
+* [TailwindCSS](https://tailwindcss.com/docs/installation/using-vite), an utility first CSS framework
+* [PayloadCMS](https://payloadcms.com/docs/getting-started/what-is-payload), headless CMS that streamlines content management
 
 # Team Roles
 **Project Manager**
