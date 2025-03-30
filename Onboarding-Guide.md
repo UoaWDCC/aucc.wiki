@@ -3,15 +3,12 @@ Welcome to the `aucc` repository! This guide will help you get set up and ready 
 ## Prerequisites
 Before getting started, ensure you have the following tools installed on your system:
 
-### Required Tools
 - **Git**: Version control system for managing code changes.
   - Installation guide: [https://git-scm.com/book/en/v2/Getting-Started-Installing-Git](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git)
-- **pnpm**: A fast and efficient package manager.
-  - Installation guide: [https://pnpm.io/installation](https://pnpm.io/installation)
 - **Node.js**: JavaScript runtime required for running the project.
-  - Recommended version: `v22.14.0`
   - Installation guide: [https://nodejs.org/en/download/](https://nodejs.org/en/download/)
-  - If you want to switch between node versions for other projects, you can use a version manager like [nvm](https://github.com/nvm-sh/nvm) or [volta](https://volta.sh/)
+  - We also recommend installing a node version manager like [volta](https://volta.sh/) or [nvm](https://github.com/nvm-sh/nvm)
+- **(Recommended) VSCode**: Code editor
 
 ## Setting Up the Project
 
