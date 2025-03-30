@@ -1,5 +1,7 @@
 Secrets are centrally managed in [**Infisical**](https://infisical.com/), and is automatically synced with Fly apps and Github Actions.
 
+The Infisical login is under the AUCC project account, and secrets should be managed by the Project Leads.
+
 ## Local Development
 
 To gain access to environment variables for local development, ensure that you first have the **Infisical CLI** installed. If not, you can install it [here](https://infisical.com/docs/cli/overview).
