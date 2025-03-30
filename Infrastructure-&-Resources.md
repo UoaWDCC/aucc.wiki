@@ -1,6 +1,6 @@
 This is documentation for the resources provisioned for the the AUCC website, and their intended usage
 
-# Compute
+# Deployments
 
 The AUCC website is deployed on **[Fly.io](https://fly.io/)**, a platform that hosts our applications on virtual private servers (VPS). We have two separate environments for the website: **staging** and **production**.
 
