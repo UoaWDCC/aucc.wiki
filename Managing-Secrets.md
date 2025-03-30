@@ -20,6 +20,6 @@ infisical export > .env
 
 
 ## Other Environments
-Infiscial is configured to automatically sync secrets with the `aucc-staging` and `aucc-production` apps.
+Infisical is configured to automatically sync secrets with the `aucc-staging` and `aucc-production` apps.
 
-We also use Insisical in GitHub Actions to populate secrets into the action's environment, using the [Infisical/secrets-action](https://github.com/Infisical/secrets-action/tree/v1.0.9/) action
+We also use Infisical in GitHub Actions to populate secrets into the action's environment, using the [Infisical/secrets-action](https://github.com/Infisical/secrets-action/tree/v1.0.9/) action
