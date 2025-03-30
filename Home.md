@@ -4,7 +4,7 @@ New to the project? Get started with the [Onboarding Guide](https://github.com/U
 
 # Goals and Scope
 ### **Project Overview**
-This project aims to develop and deploy a dynamic content website using Next.js and Payload CMS. The focus is on structuring content effectively, and implementing key functional and non-functional requirements over multiple milestones.
+This project aims to develop and deploy a dynamic content website for the Auckland University Canoe Club using Next.js and Payload CMS. The focus is on rehauling their existing website, and creating a beautiful new website with effectively structured content, implementing key functional and non-functional requirements over multiple milestones.
 
 ### **Milestone 1 – SEM1 Weeks 4-10 (6 weeks)**
 - Scaffold core website functionality:
