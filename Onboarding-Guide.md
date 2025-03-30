@@ -60,4 +60,11 @@ You may notice that there is an error along the lines of `❌ Invalid environmen
 
 We use environment variables described in `.env.example` to store sensitive secrets that should not be committed to the codebase. Check out [**Managing Secrets**](https://github.com/UoaWDCC/aucc/wiki/Managing-Secrets) for more information on how to get these secrets for local development.
 
+## Formatting and Linting
+If you are using VSCode, install the following extensions:
+- [Prettier](https://marketplace.visualstudio.com/items?itemName=esbenp.prettier-vscode), we use this extension to format files to ensure that the code format is standardized across the team.
+- [ESLint](https://marketplace.visualstudio.com/items?itemName=dbaeumer.vscode-eslint), we use this code linting to ensure developer follow certain coding guidelines.
+
+---
+
 If you have any questions, feel free to ask in the team chat!
