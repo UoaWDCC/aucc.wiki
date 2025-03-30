@@ -55,35 +55,18 @@ pnpm dev
 
 This will launch the application at `http://localhost:3000`.
 
-## Useful Commands
-
-Run ESLint and Prettier checks:
-```sh
-pnpm lint  # Lint the project
-pnpm format  # Auto-format files
-```
-
-Running Tests
-```sh
-pnpm test
-pnpm test path/to/file.ts
-```
-
-Generate types
-```sh
-pnpm build
-```
-
 ## Environment variables
+You may notice that there is an error along the lines of `❌ Invalid environment variables...` when you try to run the app for the first time.
+
 We use environment variables described in `.env.example` to store sensitive secrets that should not be committed to the codebase. Check out [**Managing Secrets**](https://github.com/UoaWDCC/aucc/wiki/Managing-Secrets) for more information on how to get these secrets for local development.
 
 ## Branching Strategy
 - **`main`**: Active development branch.
-- **Feature branches**: Create feature branches from `main` using the format `<username>-<issue-number>-<feature-description>`.
+- **Development branches**: Create feature branches from `main` with the branch name `<username>-<issue-number>-<feature-description>`.
 
 Example:
 ```sh
-git checkout -b dyzhuu-123-add-user-auth develop # This checks out a new feature branch from develop for the user authentication feature
+git checkout -b dyzhuu-123-add-user-auth main # This checks out a new branch from main for the user authentication feature
 ```
 
 ## Submitting a Pull Request (PR)
