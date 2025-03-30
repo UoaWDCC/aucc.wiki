@@ -74,6 +74,9 @@ Generate types
 pnpm build
 ```
 
+## Environment variables
+We use environment variables described in `.env.example` to store sensitive secrets that should not be committed to the codebase. Check out [**Managing Secrets**](https://github.com/UoaWDCC/aucc/wiki/Managing-Secrets) for more information on how to get these secrets for local development.
+
 ## Branching Strategy
 - **`main`**: Active development branch.
 - **Feature branches**: Create feature branches from `main` using the format `<username>-<issue-number>-<feature-description>`.
