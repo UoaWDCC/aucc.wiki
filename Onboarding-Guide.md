@@ -60,21 +60,4 @@ You may notice that there is an error along the lines of `❌ Invalid environmen
 
 We use environment variables described in `.env.example` to store sensitive secrets that should not be committed to the codebase. Check out [**Managing Secrets**](https://github.com/UoaWDCC/aucc/wiki/Managing-Secrets) for more information on how to get these secrets for local development.
 
-## Branching Strategy
-- **`main`**: Active development branch.
-- **Development branches**: Create feature branches from `main` with the branch name `<username>-<issue-number>-<feature-description>`.
-
-Example:
-```sh
-git checkout -b dyzhuu-123-add-user-auth main # This checks out a new branch from main for the user authentication feature
-```
-
-## Submitting a Pull Request (PR)
-1. Push your branch:
-   ```sh
-   git push origin dyzhuu-123-add-user-auth
-   ```
-2. Create a PR on GitHub against the `main` branch.
-3. Ensure CI checks pass and request a review.
-
 If you have any questions, feel free to ask in the team chat!
