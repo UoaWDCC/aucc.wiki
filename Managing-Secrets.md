@@ -17,3 +17,9 @@ infisical run -- npm run dev
 infisical export > .env
 ```
 *note: if you use this approach, you may need to periodically run the command to update the `.env` with the latest variables*
+
+
+## Other Environments
+Infiscial is configured to automatically sync secrets with the `aucc-staging` and `aucc-production` apps.
+
+We also use Insisical in GitHub Actions to populate secrets into the action's environment, using the [Infisical/secrets-action](https://github.com/Infisical/secrets-action/tree/v1.0.9/) action
