@@ -1,4 +1,4 @@
-Welcome to the `aucc` repository! This guide will help you get set up and ready to contribute efficiently.
+Welcome to the `aucc` repository! This guide will help you get set up and ready to contribute to the AUCC Project.
 
 ## Prerequisites
 Before getting started, ensure you have the following tools installed on your system:
