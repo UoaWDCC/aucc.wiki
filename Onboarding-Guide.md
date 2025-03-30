@@ -88,12 +88,7 @@ git checkout -b dyzhuu-123-add-user-auth develop # This checks out a new feature
    ```sh
    git push origin dyzhuu-123-add-user-auth
    ```
-2. Create a PR on GitHub against the `develop` branch.
+2. Create a PR on GitHub against the `main` branch.
 3. Ensure CI checks pass and request a review.
 
-## Additional Resources
-- [GitHub Flow](https://docs.github.com/en/get-started/quickstart/github-flow)
-- [pnpm Documentation](https://pnpm.io/)
-- [Node.js Documentation](https://nodejs.org/en/docs/)
-
-If you have any questions, feel free to ask in the team chat or open an issue in the repository!
+If you have any questions, feel free to ask in the team chat!
