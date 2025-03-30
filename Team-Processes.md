@@ -43,19 +43,8 @@
 - [ ] Ensure tests pass
 - [ ] Update documentation if needed
 
-## Review Checklist
-1. **Functionality**:
-   - Does it solve the ticket?
-   - Edge cases handled?
-2. **Code Quality**:
-   - Follows style guide?
-   - No debug code?
-3. **Security**:
-   - No sensitive data?
-   - Input sanitized?
-
 ## Process
 1. Link PR to ticket
-2. Request review from 1+ dev (recommended 2)
+2. Request review from 2+ developers (with one of them being the TL)
 3. Address all comments / have constructive discussions
 4. When you get **two approvals** → Merge within 24hrs
