@@ -25,7 +25,7 @@ volta install node
 ```
 or
 ```sh
-nvm install
+nvm install 22.14.0
 nvm use
 ```
 
