@@ -1,3 +1,19 @@
+<html>
+<body>
+<!--StartFragment--><h3>🔧 Tech Stack Overview</h3>
+
+Tech | Purpose
+-- | --
+Next.js | Full-stack React framework – used to build the frontend UI and backend APIs.
+Payload CMS | Headless CMS – manages all structured content (e.g. trips, reports, gear).
+TailwindCSS | Utility-first CSS – handles responsive design and styling.
+Docker | Used to containerize and deploy the app.
+TypeScript | Ensures type safety and better developer tooling.
+ESLint + Prettier | Code formatting and linting for consistency.
+
+</body>
+</html>
+
 ## ⚛️ Next.js – Core Framework
 
 ### 🎥 Recommended Video Tutorials
