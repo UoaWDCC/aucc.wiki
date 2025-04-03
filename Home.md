@@ -1,3 +1,5 @@
+![The AUCC Mascot John "Yoyo" Canoe](https://github.com/user-attachments/assets/0b4c0346-4651-412c-924f-e93204342b90)
+
 Welcome to the **AUCC** wiki! Here, you'll find all the necessary information to get you acquainted with the AUCC project, repository, workflows, and more.
 
 New to the project? Get started with the [Onboarding Guide](https://github.com/UoaWDCC/aucc/wiki/Onboarding-Guide)
