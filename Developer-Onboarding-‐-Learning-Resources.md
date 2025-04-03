@@ -1,5 +1,3 @@
-# AUCC Developer Onboarding – Learning Resources
-
 ## ⚛️ Next.js – Core Framework
 
 ### 🎥 Recommended Video Tutorials
