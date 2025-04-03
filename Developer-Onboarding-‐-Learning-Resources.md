@@ -12,7 +12,7 @@
 - [[📐 Layouts & Pages](https://nextjs.org/docs/app/getting-started/layouts-and-pages)](https://nextjs.org/docs/app/getting-started/layouts-and-pages)
 - [[🔗 Linking and Navigating](https://nextjs.org/docs/app/building-your-application/routing/linking-and-navigating)](https://nextjs.org/docs/app/building-your-application/routing/linking-and-navigating)
 - [[📌 Dynamic Routes](https://nextjs.org/docs/app/building-your-application/routing/dynamic-routes)](https://nextjs.org/docs/app/building-your-application/routing/dynamic-routes)
-- [[⚙️ Server/Client Components & Rendering](https://nextjs.org/docs/app/building-your-application/rendering)](https://nextjs.org/docs/app/building-your-application/rendering)
+- [[⚙️ Rendering](https://nextjs.org/docs/app/building-your-application/rendering)](https://nextjs.org/docs/app/building-your-application/rendering)
 - [[🧩 Composition Patterns](https://nextjs.org/docs/app/building-your-application/rendering/composition-patterns)](https://nextjs.org/docs/app/building-your-application/rendering/composition-patterns)
 
 ---
