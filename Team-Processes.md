@@ -3,9 +3,8 @@
 ### Sprint Cadence
 - **Sprint Length**: 1 week
 - **Ceremonies**:
-  - **Sprint Planning** (start of each sprint)
+  - **Sprint Planning / Sprint Review** (start of each sprint)
   - **Standups** (once a week, 15 mins)
-  - **Sprint Review/Demo** (end of each sprint)
   - **Retrospective** (every second sprint or as needed)
 
 ### Tools We Use
