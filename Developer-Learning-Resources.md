@@ -3,7 +3,6 @@
 <!--StartFragment--><h3>🔧 Tech Stack Overview</h3>
 
 ### Recommended Interactive tutorials!
-
 - https://react.dev/learn/tutorial-tic-tac-toe
 - https://nextjs.org/learn/react-foundations
 - https://nextjs.org/learn/dashboard-app
