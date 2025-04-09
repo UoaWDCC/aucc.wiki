@@ -7,6 +7,7 @@
 - https://nextjs.org/learn/react-foundations
 - https://nextjs.org/learn/dashboard-app
 
+
 Tech | Purpose
 -- | --
 Next.js | Full-stack React framework – used to build the frontend UI and backend APIs.
