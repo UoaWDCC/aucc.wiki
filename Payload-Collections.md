@@ -6,12 +6,12 @@ Primary collection that defines admin users.
 
 ### Fields
 
-| Field Name | Type  | Required | Description                          |
-| ---------- | ----- | -------- | ------------------------------------ |
-| name       | Text  | No       | User's display name                  |
-| email      | Email | Yes\*    | User's email address (added by auth) |
-| createdAt  | Date  | Yes      | Timestamp of creation                |
-| updatedAt  | Date  | Yes      | Timestamp of last update             |
+| Field Name | Type  | Required | Description              |
+| ---------- | ----- | -------- | ------------------------ |
+| name       | Text  | No       | User's display name      |
+| email      | Email | Yes      | User's email address     |
+| createdAt  | Date  | Yes      | Timestamp of creation    |
+| updatedAt  | Date  | Yes      | Timestamp of last update |
 
 ## Media Collection
 
