@@ -204,12 +204,3 @@ Common issues and their solutions:
 1. **Tests not running**: Ensure the test file follows the `.test.ts` or `.spec.ts` naming convention
 2. **Mocks not working**: Verify that mocks are set up before the code being tested is imported
 3. **Async test failures**: Make sure to use `async/await` or return promises in async tests
-
-## Contributing
-
-When adding new features or modifying existing ones:
-
-1. Write tests before implementing the feature (TDD approach)
-2. Ensure all tests pass before submitting a PR
-3. Include edge cases and error scenarios in your tests
-4. Update this documentation if you introduce new testing patterns or requirements
