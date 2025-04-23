@@ -1,5 +1,3 @@
-# Testing Guide
-
 This document outlines the testing practices and guidelines for the AUCC project.
 
 ## Getting Started
